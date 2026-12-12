@@ -11,4 +11,4 @@ This repository contains notes and extracted strings/symbols observed in a Super
 - `assets/libsupol.*` (ARM, ARM64, ARMv7, MIPS, MIPS64, x86, x64)
 
 ## Disclaimer
-For educational, archival, and technical analysis purposes only. Use responsibly and only on devices you own or are authorized to test.
+For educational, archival, and technical analysis purposes only. Use responsibly and only on devices you own or are authorized to test.d
